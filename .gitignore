@@ -1,0 +1,13 @@
+# Xcode & Swift
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+!default.xcworkspace
+xcuserdata/
+build/
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+.swiftpm/
+Packages/
