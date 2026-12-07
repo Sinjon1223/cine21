@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Archive Classics",
+    "internalName": "ArchiveClassics",
+    "url": "archive-classics.js",
+    "version": 1,
+    "status": 1,
+    "authors": ["CloudStream iOS"],
+    "description": "Silent films, classic serials and public-domain TV from the Internet Archive. Multi-part items show up as episodes.",
+    "language": "en",
+    "tvTypes": ["Movie", "TvSeries"],
+    "iconUrl": "https://archive.org/images/glogo.jpg"
+  }
+]

@@ -12,6 +12,7 @@ struct CloudStreamApp: App {
         // Without the .playback category, audio is muted by the silent switch and
         // the "audio" background mode has no effect.
         try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .moviePlayback)
+        try? AVAudioSession.sharedInstance().setActive(true)
     }
 
     var body: some Scene {
@@ -44,6 +45,6 @@ struct RootTabView: View {
             ExtensionsSettingsView()
                 .tabItem { Label("Extensions", systemImage: "puzzlepiece.extension.fill") }
         }
-        .tint(Color(red: 0.39, green: 0.40, blue: 0.95))
+        .tint(AppTheme.accent)
     }
 }

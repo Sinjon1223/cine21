@@ -1,0 +1,6 @@
+{
+  "name": "CloudStream iOS Examples",
+  "description": "Sample JavaScript plugins for CloudStream iOS. Public-domain films and serials from the Internet Archive.",
+  "manifestVersion": 1,
+  "pluginLists": ["plugins.json"]
+}

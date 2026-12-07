@@ -94,3 +94,19 @@ extension LibraryEntry {
         )
     }
 }
+
+extension WatchProgress {
+    /// Saves the playback position for an episode (one row per episode ID).
+    public static func upsert(episodeId: String, position: Double, duration: Double, in context: ModelContext) {
+        let key = episodeId
+        let descriptor = FetchDescriptor<WatchProgress>(predicate: #Predicate { $0.episodeId == key })
+        if let existing = try? context.fetch(descriptor).first {
+            existing.positionSeconds = position
+            existing.durationSeconds = duration
+            existing.updatedAt = .now
+        } else {
+            context.insert(WatchProgress(episodeId: key, positionSeconds: position, durationSeconds: duration))
+        }
+        try? context.save()
+    }
+}
